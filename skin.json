@@ -2,18 +2,13 @@
     "Steam-WebKit": "./css/webkit.css",
     "Patches": [
         {
-            "MatchRegexString": ".*http.*steam.*",
-            "TargetJs": "./js/webkit.js"
-        },
-        {
             "MatchRegexString": "^Steam$",
             "TargetCss": "./css/steam.css",
             "TargetJs": "./js/steam.js"
         },
         {
             "MatchRegexString": ".friendsui-container",
-            "TargetCss": "./css/friends.custom.css",
-            "TargetJs": "./js/friends.custom.js"
+            "TargetCss": "./css/friends.custom.css"
         },
         {
             "MatchRegexString": "Menu$",
@@ -28,7 +23,7 @@
     "author": "EugeneXXXie",
     "description": "BlueArchive Steam theme",
     "name": "BlueArchive",
-    "version": "1.3.70",
+    "version": "1.3.71",
     "github": {
         "owner": "EugeneXXXie",
         "repo_name": "blueArchiveSteamSkin"
