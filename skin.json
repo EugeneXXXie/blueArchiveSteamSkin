@@ -28,7 +28,7 @@
     "author": "EugeneXXXie",
     "description": "BlueArchive Steam theme",
     "name": "BlueArchive",
-    "version": "1.3.61",
+    "version": "1.3.70",
     "github": {
         "owner": "EugeneXXXie",
         "repo_name": "blueArchiveSteamSkin"
@@ -40,7 +40,7 @@
         "Blue",
         "Light",
         "Anime",
-        "Game"
+        "Games"
     ],
     "header_image": "https://raw.githubusercontent.com/EugeneXXXie/imagesBase/master/blueArchiveSteamSkinImages/baLOGO.png",
     "splash_image": "https://raw.githubusercontent.com/EugeneXXXie/imagesBase/master/blueArchiveSteamSkinImages/baLOGO.png"
